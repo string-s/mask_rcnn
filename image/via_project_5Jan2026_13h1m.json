@@ -1,0 +1,2679 @@
+{
+    "_via_settings": {
+        "ui": {
+            "annotation_editor_height": 25,
+            "annotation_editor_fontsize": 0.8,
+            "leftsidebar_width": 16,
+            "image_grid": {
+                "img_height": 80,
+                "rshape_fill": "none",
+                "rshape_fill_opacity": 0.3,
+                "rshape_stroke": "yellow",
+                "rshape_stroke_width": 2,
+                "show_region_shape": true,
+                "show_image_policy": "all"
+            },
+            "image": {
+                "region_label": "__via_region_id__",
+                "region_color": "__via_default_region_color__",
+                "region_label_font": "10px Sans",
+                "on_image_annotation_editor_placement": "NEAR_REGION"
+            }
+        },
+        "core": {
+            "buffer_size": 18,
+            "filepath": {},
+            "default_filepath": ""
+        },
+        "project": {
+            "name": "via_project_5Jan2026_13h1m"
+        }
+    },
+    "_via_img_metadata": {
+        "1.png985972": {
+            "filename": "1.png",
+            "size": 985972,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            719,
+                            710,
+                            700,
+                            651,
+                            631,
+                            615,
+                            607,
+                            575,
+                            563,
+                            544,
+                            511,
+                            568,
+                            523,
+                            511,
+                            443,
+                            476,
+                            387,
+                            392,
+                            257,
+                            244,
+                            212,
+                            255,
+                            239,
+                            329,
+                            340,
+                            392,
+                            514,
+                            652,
+                            673
+                        ],
+                        "all_points_y": [
+                            72,
+                            69,
+                            94,
+                            50,
+                            77,
+                            62,
+                            67,
+                            42,
+                            55,
+                            38,
+                            82,
+                            131,
+                            190,
+                            185,
+                            273,
+                            300,
+                            409,
+                            415,
+                            575,
+                            564,
+                            603,
+                            635,
+                            664,
+                            743,
+                            733,
+                            765,
+                            560,
+                            185,
+                            191
+                        ]
+                    },
+                    "region_attributes": {
+                        "name": "not_defined",
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            749,
+                            615,
+                            521,
+                            653
+                        ],
+                        "all_points_y": [
+                            333,
+                            289,
+                            547,
+                            595
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            838,
+                            722,
+                            672,
+                            651,
+                            614,
+                            748
+                        ],
+                        "all_points_y": [
+                            94,
+                            71,
+                            193,
+                            185,
+                            286,
+                            333
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            987,
+                            748,
+                            839,
+                            1055,
+                            1028
+                        ],
+                        "all_points_y": [
+                            420,
+                            337,
+                            94,
+                            136,
+                            311
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            888,
+                            986,
+                            746,
+                            653
+                        ],
+                        "all_points_y": [
+                            679,
+                            422,
+                            336,
+                            598
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            625,
+                            652,
+                            886,
+                            764,
+                            704,
+                            523
+                        ],
+                        "all_points_y": [
+                            671,
+                            596,
+                            681,
+                            951,
+                            951,
+                            845
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            412,
+                            523,
+                            626,
+                            652,
+                            516,
+                            389
+                        ],
+                        "all_points_y": [
+                            779,
+                            844,
+                            672,
+                            595,
+                            548,
+                            764
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        },
+        "3.png1351023": {
+            "filename": "3.png",
+            "size": 1351023,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            609,
+                            640,
+                            665,
+                            664,
+                            669,
+                            668,
+                            1224,
+                            1016,
+                            924,
+                            833,
+                            707,
+                            577,
+                            454,
+                            358,
+                            242,
+                            231,
+                            196,
+                            203,
+                            110,
+                            91,
+                            99,
+                            104,
+                            215,
+                            238,
+                            243,
+                            217,
+                            255,
+                            270,
+                            573,
+                            599,
+                            651,
+                            670,
+                            764,
+                            880,
+                            867,
+                            867,
+                            1010,
+                            827,
+                            830,
+                            632
+                        ],
+                        "all_points_y": [
+                            44,
+                            0,
+                            27,
+                            53,
+                            60,
+                            74,
+                            457,
+                            799,
+                            849,
+                            884,
+                            917,
+                            922,
+                            907,
+                            879,
+                            818,
+                            832,
+                            820,
+                            805,
+                            762,
+                            724,
+                            702,
+                            694,
+                            605,
+                            631,
+                            646,
+                            687,
+                            717,
+                            700,
+                            908,
+                            864,
+                            900,
+                            867,
+                            847,
+                            669,
+                            628,
+                            592,
+                            351,
+                            225,
+                            210,
+                            77
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            614,
+                            642,
+                            646,
+                            748,
+                            733,
+                            891,
+                            739,
+                            786,
+                            674,
+                            768,
+                            879,
+                            862,
+                            862,
+                            1010,
+                            825,
+                            827,
+                            633
+                        ],
+                        "all_points_y": [
+                            104,
+                            133,
+                            161,
+                            241,
+                            264,
+                            378,
+                            636,
+                            673,
+                            862,
+                            848,
+                            665,
+                            630,
+                            592,
+                            350,
+                            226,
+                            209,
+                            81
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            330,
+                            404,
+                            474,
+                            414
+                        ],
+                        "all_points_y": [
+                            509,
+                            562,
+                            452,
+                            414
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            307,
+                            354,
+                            352,
+                            322,
+                            324,
+                            281,
+                            268,
+                            255,
+                            217,
+                            243,
+                            238,
+                            214
+                        ],
+                        "all_points_y": [
+                            535,
+                            572,
+                            595,
+                            633,
+                            638,
+                            705,
+                            700,
+                            713,
+                            690,
+                            646,
+                            631,
+                            605
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        },
+        "4.png762122": {
+            "filename": "4.png",
+            "size": 762122,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            278,
+                            333,
+                            312,
+                            345,
+                            410,
+                            272,
+                            144,
+                            168,
+                            181,
+                            190,
+                            194,
+                            203,
+                            209
+                        ],
+                        "all_points_y": [
+                            315,
+                            367,
+                            398,
+                            428,
+                            444,
+                            672,
+                            476,
+                            456,
+                            470,
+                            444,
+                            445,
+                            432,
+                            436
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            116,
+                            144,
+                            243,
+                            203,
+                            172,
+                            183
+                        ],
+                        "all_points_y": [
+                            510,
+                            481,
+                            630,
+                            672,
+                            628,
+                            616
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            221,
+                            234,
+                            204,
+                            244,
+                            345,
+                            255
+                        ],
+                        "all_points_y": [
+                            735,
+                            721,
+                            672,
+                            631,
+                            793,
+                            794
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            439,
+                            344,
+                            271,
+                            328,
+                            473
+                        ],
+                        "all_points_y": [
+                            783,
+                            791,
+                            675,
+                            582,
+                            724
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            527,
+                            473,
+                            328,
+                            380
+                        ],
+                        "all_points_y": [
+                            635,
+                            720,
+                            585,
+                            499
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            432,
+                            408,
+                            380,
+                            609,
+                            621,
+                            482
+                        ],
+                        "all_points_y": [
+                            461,
+                            453,
+                            497,
+                            552,
+                            521,
+                            386
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            548,
+                            481,
+                            622,
+                            691
+                        ],
+                        "all_points_y": [
+                            275,
+                            386,
+                            520,
+                            425
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            731,
+                            757,
+                            692,
+                            547,
+                            578,
+                            588,
+                            608,
+                            620,
+                            625,
+                            633,
+                            641,
+                            721
+                        ],
+                        "all_points_y": [
+                            279,
+                            306,
+                            412,
+                            277,
+                            225,
+                            237,
+                            205,
+                            214,
+                            207,
+                            211,
+                            209,
+                            293
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            755,
+                            783,
+                            775,
+                            871,
+                            866,
+                            953,
+                            825,
+                            693
+                        ],
+                        "all_points_y": [
+                            309,
+                            342,
+                            358,
+                            452,
+                            459,
+                            553,
+                            552,
+                            419
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            953,
+                            986,
+                            973,
+                            1056,
+                            1068,
+                            1047,
+                            981,
+                            883
+                        ],
+                        "all_points_y": [
+                            554,
+                            589,
+                            608,
+                            685,
+                            724,
+                            755,
+                            758,
+                            666
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            805,
+                            747,
+                            833,
+                            907,
+                            883,
+                            980,
+                            792
+                        ],
+                        "all_points_y": [
+                            744,
+                            691,
+                            553,
+                            620,
+                            667,
+                            759,
+                            769
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            672,
+                            545,
+                            605,
+                            744,
+                            803,
+                            791
+                        ],
+                        "all_points_y": [
+                            769,
+                            650,
+                            554,
+                            692,
+                            748,
+                            770
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            445,
+                            666,
+                            528,
+                            441
+                        ],
+                        "all_points_y": [
+                            782,
+                            772,
+                            638,
+                            782
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            743,
+                            608,
+                            692,
+                            833
+                        ],
+                        "all_points_y": [
+                            683,
+                            555,
+                            417,
+                            555
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        },
+        "5.png470531": {
+            "filename": "5.png",
+            "size": 470531,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            33,
+                            263,
+                            331,
+                            349,
+                            37
+                        ],
+                        "all_points_y": [
+                            501,
+                            471,
+                            492,
+                            607,
+                            647
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            41,
+                            89,
+                            384,
+                            348,
+                            38
+                        ],
+                        "all_points_y": [
+                            810,
+                            848,
+                            842,
+                            608,
+                            650
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            503,
+                            598,
+                            516,
+                            386,
+                            330
+                        ],
+                        "all_points_y": [
+                            550,
+                            539,
+                            837,
+                            839,
+                            491
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            866,
+                            596,
+                            517,
+                            812,
+                            881
+                        ],
+                        "all_points_y": [
+                            497,
+                            538,
+                            838,
+                            831,
+                            549
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            906,
+                            1007,
+                            1224,
+                            1231,
+                            1167,
+                            812,
+                            884
+                        ],
+                        "all_points_y": [
+                            615,
+                            635,
+                            575,
+                            759,
+                            822,
+                            831,
+                            550
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        },
+        "6.png435695": {
+            "filename": "6.png",
+            "size": 435695,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            113,
+                            151,
+                            154,
+                            325,
+                            326,
+                            495,
+                            495,
+                            448,
+                            451,
+                            117
+                        ],
+                        "all_points_y": [
+                            74,
+                            74,
+                            87,
+                            86,
+                            66,
+                            69,
+                            165,
+                            162,
+                            586,
+                            587
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            501,
+                            796,
+                            801,
+                            455,
+                            454,
+                            503
+                        ],
+                        "all_points_y": [
+                            71,
+                            70,
+                            252,
+                            255,
+                            167,
+                            166
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            808,
+                            811,
+                            736,
+                            737,
+                            851,
+                            851,
+                            1002,
+                            1002,
+                            1145,
+                            1145,
+                            1167,
+                            1166,
+                            1145,
+                            1145
+                        ],
+                        "all_points_y": [
+                            70,
+                            474,
+                            476,
+                            586,
+                            586,
+                            537,
+                            535,
+                            587,
+                            587,
+                            316,
+                            316,
+                            278,
+                            278,
+                            68
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            458,
+                            729,
+                            729,
+                            800,
+                            800,
+                            458
+                        ],
+                        "all_points_y": [
+                            587,
+                            587,
+                            467,
+                            463,
+                            262,
+                            263
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            113,
+                            113,
+                            858,
+                            859,
+                            992,
+                            992,
+                            1142,
+                            1145,
+                            1053,
+                            158,
+                            111,
+                            114,
+                            134,
+                            135
+                        ],
+                        "all_points_y": [
+                            636,
+                            596,
+                            596,
+                            548,
+                            548,
+                            595,
+                            597,
+                            773,
+                            883,
+                            881,
+                            838,
+                            702,
+                            700,
+                            638
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        },
+        "7.png304579": {
+            "filename": "7.png",
+            "size": 304579,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            246,
+                            246,
+                            158,
+                            160,
+                            168,
+                            243,
+                            245,
+                            288,
+                            346,
+                            355,
+                            361,
+                            311,
+                            277,
+                            281
+                        ],
+                        "all_points_y": [
+                            250,
+                            353,
+                            353,
+                            372,
+                            382,
+                            386,
+                            481,
+                            483,
+                            513,
+                            515,
+                            334,
+                            339,
+                            317,
+                            251
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            287,
+                            260,
+                            379,
+                            414,
+                            292
+                        ],
+                        "all_points_y": [
+                            596,
+                            664,
+                            711,
+                            631,
+                            589
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            521,
+                            522,
+                            715,
+                            714
+                        ],
+                        "all_points_y": [
+                            338,
+                            616,
+                            614,
+                            337
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            913,
+                            1011,
+                            1006,
+                            735,
+                            715,
+                            715,
+                            913
+                        ],
+                        "all_points_y": [
+                            313,
+                            312,
+                            615,
+                            611,
+                            611,
+                            334,
+                            337
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        },
+        "R.png37035": {
+            "filename": "R.png",
+            "size": 37035,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            40,
+                            58,
+                            76,
+                            147,
+                            206,
+                            257,
+                            244,
+                            239,
+                            236,
+                            182,
+                            42,
+                            49,
+                            33,
+                            41
+                        ],
+                        "all_points_y": [
+                            11,
+                            12,
+                            58,
+                            130,
+                            151,
+                            153,
+                            220,
+                            220,
+                            231,
+                            210,
+                            65,
+                            60,
+                            34,
+                            32
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            358,
+                            342,
+                            245,
+                            258
+                        ],
+                        "all_points_y": [
+                            178,
+                            245,
+                            221,
+                            153
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            420,
+                            358,
+                            342,
+                            400
+                        ],
+                        "all_points_y": [
+                            196,
+                            178,
+                            252,
+                            267
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            335,
+                            343,
+                            240,
+                            238,
+                            187,
+                            173,
+                            102,
+                            86,
+                            87,
+                            102,
+                            171,
+                            298,
+                            305
+                        ],
+                        "all_points_y": [
+                            276,
+                            246,
+                            220,
+                            230,
+                            212,
+                            235,
+                            196,
+                            196,
+                            203,
+                            205,
+                            240,
+                            291,
+                            270
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        },
+        "sand.PNG61842": {
+            "filename": "sand.PNG",
+            "size": 61842,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            24,
+                            24,
+                            71,
+                            115,
+                            116,
+                            111,
+                            102,
+                            86,
+                            59,
+                            52,
+                            44,
+                            32
+                        ],
+                        "all_points_y": [
+                            62,
+                            100,
+                            110,
+                            110,
+                            108,
+                            91,
+                            90,
+                            95,
+                            82,
+                            78,
+                            76,
+                            71
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            24,
+                            22,
+                            73,
+                            115,
+                            113,
+                            95,
+                            80
+                        ],
+                        "all_points_y": [
+                            120,
+                            99,
+                            112,
+                            111,
+                            116,
+                            112,
+                            120
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            23,
+                            80,
+                            96,
+                            112,
+                            122,
+                            124,
+                            144,
+                            144,
+                            124,
+                            107,
+                            56,
+                            37,
+                            24
+                        ],
+                        "all_points_y": [
+                            120,
+                            122,
+                            114,
+                            118,
+                            119,
+                            126,
+                            126,
+                            146,
+                            143,
+                            148,
+                            149,
+                            152,
+                            150
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            24,
+                            70,
+                            136,
+                            124,
+                            101,
+                            92,
+                            88,
+                            53,
+                            44,
+                            25
+                        ],
+                        "all_points_y": [
+                            170,
+                            158,
+                            158,
+                            143,
+                            150,
+                            148,
+                            149,
+                            150,
+                            153,
+                            150
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            23,
+                            71,
+                            134,
+                            144,
+                            132,
+                            111,
+                            90,
+                            74,
+                            54,
+                            38,
+                            24
+                        ],
+                        "all_points_y": [
+                            168,
+                            158,
+                            160,
+                            162,
+                            171,
+                            174,
+                            176,
+                            180,
+                            192,
+                            191,
+                            199
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            118,
+                            127,
+                            147,
+                            168,
+                            184,
+                            184,
+                            186,
+                            161,
+                            144,
+                            136,
+                            126,
+                            127,
+                            141,
+                            143,
+                            123,
+                            125,
+                            114
+                        ],
+                        "all_points_y": [
+                            106,
+                            101,
+                            97,
+                            108,
+                            122,
+                            144,
+                            149,
+                            164,
+                            162,
+                            159,
+                            144,
+                            142,
+                            144,
+                            126,
+                            126,
+                            117,
+                            119
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            172,
+                            163,
+                            188,
+                            193,
+                            248,
+                            256,
+                            263,
+                            268,
+                            271,
+                            269,
+                            241,
+                            241,
+                            214,
+                            213,
+                            162,
+                            172
+                        ],
+                        "all_points_y": [
+                            169,
+                            164,
+                            148,
+                            152,
+                            140,
+                            141,
+                            157,
+                            190,
+                            198,
+                            206,
+                            234,
+                            198,
+                            195,
+                            189,
+                            190,
+                            172
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            175,
+                            228,
+                            227,
+                            190,
+                            183,
+                            182,
+                            184,
+                            185
+                        ],
+                        "all_points_y": [
+                            111,
+                            110,
+                            142,
+                            150,
+                            146,
+                            141,
+                            134,
+                            120
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            169,
+                            201,
+                            206,
+                            208,
+                            226,
+                            234,
+                            248,
+                            256,
+                            259,
+                            255,
+                            255,
+                            243,
+                            234,
+                            232,
+                            227,
+                            227
+                        ],
+                        "all_points_y": [
+                            105,
+                            73,
+                            74,
+                            73,
+                            72,
+                            68,
+                            70,
+                            84,
+                            92,
+                            103,
+                            107,
+                            128,
+                            135,
+                            142,
+                            144,
+                            110
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            383,
+                            390,
+                            390,
+                            386,
+                            391,
+                            399,
+                            400,
+                            398,
+                            402,
+                            409,
+                            417,
+                            423,
+                            441,
+                            444,
+                            441,
+                            444,
+                            441,
+                            442,
+                            445,
+                            444,
+                            433,
+                            426,
+                            423,
+                            415,
+                            406,
+                            392
+                        ],
+                        "all_points_y": [
+                            86,
+                            109,
+                            119,
+                            128,
+                            137,
+                            143,
+                            147,
+                            164,
+                            170,
+                            173,
+                            178,
+                            177,
+                            163,
+                            147,
+                            143,
+                            124,
+                            114,
+                            84,
+                            70,
+                            63,
+                            61,
+                            50,
+                            49,
+                            52,
+                            64,
+                            71
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        },
+        "sand2.png113867": {
+            "filename": "sand2.png",
+            "size": 113867,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            132,
+                            181,
+                            181,
+                            74
+                        ],
+                        "all_points_y": [
+                            42,
+                            42,
+                            136,
+                            137
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            58,
+                            73,
+                            277,
+                            277,
+                            60,
+                            58
+                        ],
+                        "all_points_y": [
+                            160,
+                            138,
+                            138,
+                            204,
+                            205,
+                            205
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            59,
+                            59,
+                            182,
+                            181,
+                            126,
+                            126,
+                            75
+                        ],
+                        "all_points_y": [
+                            237,
+                            207,
+                            208,
+                            275,
+                            275,
+                            262,
+                            263
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            293,
+                            382,
+                            184,
+                            184
+                        ],
+                        "all_points_y": [
+                            275,
+                            209,
+                            208,
+                            275
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            367,
+                            279,
+                            279,
+                            386,
+                            389,
+                            390,
+                            369
+                        ],
+                        "all_points_y": [
+                            138,
+                            139,
+                            204,
+                            204,
+                            202,
+                            146,
+                            146
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            283,
+                            183,
+                            184,
+                            367,
+                            368,
+                            298,
+                            298,
+                            283
+                        ],
+                        "all_points_y": [
+                            43,
+                            43,
+                            136,
+                            136,
+                            69,
+                            68,
+                            55,
+                            55
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        },
+        "sand3.png136656": {
+            "filename": "sand3.png",
+            "size": 136656,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            31,
+                            149,
+                            141,
+                            54,
+                            28,
+                            17,
+                            11
+                        ],
+                        "all_points_y": [
+                            119,
+                            119,
+                            21,
+                            15,
+                            23,
+                            36,
+                            55
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            255,
+                            149,
+                            141,
+                            248
+                        ],
+                        "all_points_y": [
+                            119,
+                            119,
+                            21,
+                            30
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            342,
+                            248,
+                            256,
+                            348
+                        ],
+                        "all_points_y": [
+                            39,
+                            30,
+                            119,
+                            119
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            476,
+                            341,
+                            348,
+                            474
+                        ],
+                        "all_points_y": [
+                            50,
+                            39,
+                            118,
+                            119
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            470,
+                            399,
+                            392,
+                            353,
+                            348,
+                            474
+                        ],
+                        "all_points_y": [
+                            180,
+                            191,
+                            184,
+                            186,
+                            119,
+                            120
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            262,
+                            255,
+                            348,
+                            353
+                        ],
+                        "all_points_y": [
+                            192,
+                            119,
+                            120,
+                            186
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            154,
+                            149,
+                            256,
+                            262
+                        ],
+                        "all_points_y": [
+                            202,
+                            119,
+                            120,
+                            192
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            67,
+                            56,
+                            31,
+                            149,
+                            154
+                        ],
+                        "all_points_y": [
+                            209,
+                            202,
+                            119,
+                            120,
+                            202
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        },
+        "2.png449987": {
+            "filename": "2.png",
+            "size": 449987,
+            "regions": [
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            426,
+                            663,
+                            639,
+                            628,
+                            583,
+                            572,
+                            280,
+                            280,
+                            297,
+                            300,
+                            316,
+                            313,
+                            389,
+                            405,
+                            421
+                        ],
+                        "all_points_y": [
+                            162,
+                            196,
+                            265,
+                            339,
+                            417,
+                            479,
+                            483,
+                            469,
+                            469,
+                            421,
+                            417,
+                            277,
+                            255,
+                            192,
+                            193
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            740,
+                            759,
+                            1036,
+                            1021,
+                            983,
+                            983,
+                            767,
+                            766,
+                            741
+                        ],
+                        "all_points_y": [
+                            314,
+                            213,
+                            253,
+                            356,
+                            352,
+                            482,
+                            484,
+                            460,
+                            460
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            559,
+                            572,
+                            281,
+                            282,
+                            498,
+                            542
+                        ],
+                        "all_points_y": [
+                            529,
+                            482,
+                            484,
+                            633,
+                            713,
+                            557
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                },
+                {
+                    "shape_attributes": {
+                        "name": "polygon",
+                        "all_points_x": [
+                            681,
+                            740,
+                            740,
+                            766,
+                            765,
+                            980,
+                            982,
+                            949,
+                            949,
+                            860,
+                            542,
+                            592,
+                            682
+                        ],
+                        "all_points_y": [
+                            482,
+                            483,
+                            462,
+                            463,
+                            482,
+                            483,
+                            503,
+                            503,
+                            614,
+                            849,
+                            730,
+                            597,
+                            597
+                        ]
+                    },
+                    "region_attributes": {
+                        "type": "Construction_Area",
+                        "image_quality": {
+                            "good": true,
+                            "frontal": true,
+                            "good_illumination": true
+                        }
+                    }
+                }
+            ],
+            "file_attributes": {
+                "caption": "",
+                "public_domain": "no",
+                "image_url": ""
+            }
+        }
+    },
+    "_via_attributes": {
+        "region": {
+            "name": {
+                "type": "image",
+                "description": "Name of the object",
+                "options": {},
+                "default_options": {}
+            },
+            "type": {
+                "type": "dropdown",
+                "description": "Category of object",
+                "options": {
+                    "bird": "Bird",
+                    "human": "Human",
+                    "cup": "Cup (object)",
+                    "unknown": "Unknown (object)"
+                },
+                "default_options": {
+                    "unknown": true
+                }
+            },
+            "image_quality": {
+                "type": "checkbox",
+                "description": "Quality of image region",
+                "options": {
+                    "blur": "Blurred region",
+                    "good_illumination": "Good Illumination",
+                    "frontal": "Object in Frontal View"
+                },
+                "default_options": {
+                    "good": true,
+                    "frontal": true,
+                    "good_illumination": true
+                }
+            }
+        },
+        "file": {
+            "caption": {
+                "type": "text",
+                "description": "",
+                "default_value": ""
+            },
+            "public_domain": {
+                "type": "radio",
+                "description": "",
+                "options": {
+                    "yes": "Yes",
+                    "no": "No"
+                },
+                "default_options": {
+                    "no": true
+                }
+            },
+            "image_url": {
+                "type": "text",
+                "description": "",
+                "default_value": ""
+            }
+        }
+    },
+    "_via_data_format_version": "2.0.10",
+    "_via_image_id_list": [
+        "1.png985972",
+        "3.png1351023",
+        "4.png762122",
+        "5.png470531",
+        "6.png435695",
+        "7.png304579",
+        "R.png37035",
+        "sand.PNG61842",
+        "sand2.png113867",
+        "sand3.png136656",
+        "2.png449987"
+    ]
+}
